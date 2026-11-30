@@ -12,6 +12,10 @@ class Mnemo < Formula
   service do
     run [opt_bin/"mnemo"]
     keep_alive true
+    # Shutdown drains intake and the store for up to ~17 s (main.go,
+    # drainIntakeGrace + drainStoreBudget); launchd's default ExitTimeOut
+    # of 5 s would SIGKILL it mid-drain.
+    stop_timeout 25
     log_path var/"log/mnemo.log"
     error_log_path var/"log/mnemo.log"
     working_dir HOMEBREW_PREFIX
@@ -31,15 +35,15 @@ class Mnemo < Formula
 
   desc "Searchable memory for coding-agent session transcripts"
   homepage "https://github.com/marcelocantos/mnemo"
-  url "https://github.com/marcelocantos/mnemo/archive/refs/tags/v0.118.0.tar.gz"
-  version "0.118.0"
-  sha256 "c65ae5ead7c96e82aa24a735c11509531ca2f680d10267aeda3b131ca9c3a9ec"
+  url "https://github.com/marcelocantos/mnemo/archive/refs/tags/v0.119.0.tar.gz"
+  version "0.119.0"
+  sha256 "c4a16fbd42ad8d82068a5f31df5876dbeb3f4672b96ad4a30dc0e8a563a30dac"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcelocantos/mnemo/releases/download/v0.118.0/mnemo-0.118.0-darwin-arm64.tar.gz"
-      sha256 "bd45096d6763aa0c5f2cc3061cd186cca5e7278a981d90767e8540afe7ca0a7e"
+      url "https://github.com/marcelocantos/mnemo/releases/download/v0.119.0/mnemo-0.119.0-darwin-arm64.tar.gz"
+      sha256 "af26be30571859ce447fa1fb959370b7fb1451e65564cecba6bb841dfb537f9b"
     end
   end
 
