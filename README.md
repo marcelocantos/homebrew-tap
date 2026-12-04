@@ -21,6 +21,7 @@ brew install marcelocantos/tap/<formula>
 | [doit](https://github.com/marcelocantos/doit)               | Agentic gatekeeper for claude code  three-level policy engine, starlark rules,   | `brew install doit`        |
 | [ged](https://github.com/marcelocantos/ge)                  | ge development daemon — dashboard and bridge for game servers and players        | `brew install ged`         |
 | [jevons](https://github.com/marcelocantos/jevons)           | Personal ai assistant  grok acp overseer, fleet of coding agents, voice-first w  | `brew install jevons`      |
+| [loadmon](https://github.com/marcelocantos/loadmon)         | Menu-bar cpu, gpu, network, and disk monitor                                     | `brew install loadmon`     |
 | [mcpbridge](https://github.com/marcelocantos/mcpbridge)     | Transparent wrapper for mcp servers  keeps agent sessions alive across server r  | `brew install mcpbridge`   |
 | [mnemo](https://github.com/marcelocantos/mnemo)             | Searchable memory for coding-agent session transcripts                           | `brew install mnemo`       |
 | [pageflip](https://github.com/marcelocantos/pageflip)       | Capture slides from a screen region whenever they change                         | `brew install pageflip`    |
