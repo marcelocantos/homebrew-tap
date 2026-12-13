@@ -15,27 +15,27 @@ class Sawmill < Formula
 
   desc "Mcp server for ast-level multi-language code transformations"
   homepage "https://github.com/marcelocantos/sawmill"
-  url "https://github.com/marcelocantos/sawmill/archive/refs/tags/v0.21.0.tar.gz"
-  version "0.21.0"
-  sha256 "08b3d233008b54236331674b2bf0eac542dada130e5fe7372c51b2f6eeb046a6"
+  url "https://github.com/marcelocantos/sawmill/archive/refs/tags/v0.22.0.tar.gz"
+  version "0.22.0"
+  sha256 "db615d8da8ab371cd63032ea20ac9ef2f9b8b9f2ff27c5ac752bd9e33e4d3be2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcelocantos/sawmill/releases/download/v0.21.0/sawmill-0.21.0-darwin-arm64.tar.gz"
-      sha256 "7e05b71dd93d35a30ca9df6cf72406912e8254b5ba3c278c2cd7a358c5879f9a"
+      url "https://github.com/marcelocantos/sawmill/releases/download/v0.22.0/sawmill-0.22.0-darwin-arm64.tar.gz"
+      sha256 "8cc31c1e0138f4dd90379b72dd7a8e0a365c309ed1072fab307136f575f9f86a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcelocantos/sawmill/releases/download/v0.21.0/sawmill-0.21.0-linux-amd64.tar.gz"
-      sha256 "c1574da6a507101c5767c6dd47f834aabef50e2d76a5eb7088005d8c8bd30c36"
+      url "https://github.com/marcelocantos/sawmill/releases/download/v0.22.0/sawmill-0.22.0-linux-amd64.tar.gz"
+      sha256 "f0f00af818054556556ec4bf98d293f6a5059e19442a8f033f1bffd5d23a1eda"
     end
 
     on_arm do
-      url "https://github.com/marcelocantos/sawmill/releases/download/v0.21.0/sawmill-0.21.0-linux-arm64.tar.gz"
-      sha256 "2950b7bc6723bf217c2e7cd66a1d543339bbe2800b31994ff6c356ab25f96675"
+      url "https://github.com/marcelocantos/sawmill/releases/download/v0.22.0/sawmill-0.22.0-linux-arm64.tar.gz"
+      sha256 "183a14d07c92e4d8ab6599b282005d9ad965e39e6c590193034cf0a2ea3c4104"
     end
   end
 
