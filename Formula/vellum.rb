@@ -48,15 +48,15 @@ class Vellum < Formula
 
   desc "Convert markdown, pdf, and rich text via mcp, cli, and clipboard"
   homepage "https://github.com/marcelocantos/vellum"
-  url "https://github.com/marcelocantos/vellum/archive/refs/tags/v0.54.0.tar.gz"
-  version "0.54.0"
-  sha256 "b440663857cb82afe3e98b0151f1a2fc411fc899f05cd524be67a5d716ee425e"
+  url "https://github.com/marcelocantos/vellum/archive/refs/tags/v0.55.0.tar.gz"
+  version "0.55.0"
+  sha256 "b99976a49c34d0f271ca1872327a13ef48c972d0ed4a7084ce28bfd2619db391"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcelocantos/vellum/releases/download/v0.54.0/vellum-0.54.0-darwin-arm64.tar.gz"
-      sha256 "abc2e5fe935e436a8060d12057a2ed59e14c0ecabedc4d1bac05ed2033005c1a"
+      url "https://github.com/marcelocantos/vellum/releases/download/v0.55.0/vellum-0.55.0-darwin-arm64.tar.gz"
+      sha256 "9e23bce0b8e95d0a5df87257c720e8139311c1dfb286e1feee6f164ad44daa72"
     end
   end
 
