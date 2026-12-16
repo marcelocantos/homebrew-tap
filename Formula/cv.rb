@@ -5,27 +5,27 @@
 class Cv < Formula
   desc "Build tool with make's dependency-graph model, minus 48 years of accumulated pai"
   homepage "https://github.com/marcelocantos/cv"
-  url "https://github.com/marcelocantos/cv/archive/refs/tags/v0.26.0.tar.gz"
-  version "0.26.0"
-  sha256 "f9d0e033581256fe35d29b25330e4c4a547058de7614c90f56e5d94bcd8dc6c1"
+  url "https://github.com/marcelocantos/cv/archive/refs/tags/v0.28.0.tar.gz"
+  version "0.28.0"
+  sha256 "13cf84184edeb6d84d2ce210138d937236483487683a4631e43a2da54aea0651"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcelocantos/cv/releases/download/v0.26.0/cv-0.26.0-darwin-arm64.tar.gz"
-      sha256 "2a1d163a6b51ac2e775c9b475496096a9f8abb62d930703aa5ad35d4ca14a4c9"
+      url "https://github.com/marcelocantos/cv/releases/download/v0.28.0/cv-0.28.0-darwin-arm64.tar.gz"
+      sha256 "ef029574e6848959d07fc0f40f5b640f154561e2a00dd9167e7acd641fe71de0"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcelocantos/cv/releases/download/v0.26.0/cv-0.26.0-linux-amd64.tar.gz"
-      sha256 "81668462aed645ef465010c5efdf54ce779d0da70a5cb28cffea20e709be42fb"
+      url "https://github.com/marcelocantos/cv/releases/download/v0.28.0/cv-0.28.0-linux-amd64.tar.gz"
+      sha256 "29cc7f7c12fdb702ee6433de9cb885a071e880991a49b37efd2462f362f7af31"
     end
 
     on_arm do
-      url "https://github.com/marcelocantos/cv/releases/download/v0.26.0/cv-0.26.0-linux-arm64.tar.gz"
-      sha256 "1c9914b8735ed37b4b71e82095ebce393e983b6ea97d457c1df82ecc7e9d280a"
+      url "https://github.com/marcelocantos/cv/releases/download/v0.28.0/cv-0.28.0-linux-arm64.tar.gz"
+      sha256 "e68c38ea46e821f2fb021f5e1e144ba287e3412b176467511f601138bf945e2a"
     end
   end
 
