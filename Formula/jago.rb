@@ -5,32 +5,32 @@
 class Jago < Formula
   desc "Command-line transpiler from spring boot applications to go"
   homepage "https://github.com/marcelocantos/jago"
-  url "https://github.com/marcelocantos/jago/archive/refs/tags/v0.2.0.tar.gz"
-  version "0.2.0"
-  sha256 "3e2ecb850367574a14e05545a2cd59d2fe6f8dbce22701ec178e5ccd9c3f18a5"
+  url "https://github.com/marcelocantos/jago/archive/refs/tags/v0.3.0.tar.gz"
+  version "0.3.0"
+  sha256 "494a964b48b7a5283f8b8a182ca44839fc302773a5df22ddb4ee6b27d5734d38"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/marcelocantos/jago/releases/download/v0.2.0/jago-0.2.0-darwin-amd64.tar.gz"
-      sha256 "60647cab1730ec988f1f677b5ad491866dd6a059a81811649aba09db92714436"
+      url "https://github.com/marcelocantos/jago/releases/download/v0.3.0/jago-0.3.0-darwin-amd64.tar.gz"
+      sha256 "a3e6394c5e4e55617909e4c87ae0566fc18d39bf483a232d9ab7e5a6e6613ec9"
     end
 
     on_arm do
-      url "https://github.com/marcelocantos/jago/releases/download/v0.2.0/jago-0.2.0-darwin-arm64.tar.gz"
-      sha256 "fa4116ada2a831f223747d186d8ae980a7f522e6f3fd5615f968349d01bb02d8"
+      url "https://github.com/marcelocantos/jago/releases/download/v0.3.0/jago-0.3.0-darwin-arm64.tar.gz"
+      sha256 "46650f3259768f031100bee347ba39b1de13390053edb749302e1daac2796894"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcelocantos/jago/releases/download/v0.2.0/jago-0.2.0-linux-amd64.tar.gz"
-      sha256 "3fce6df96ca67c4c5ea4c5c6af07d669e5fe2cdade200b0d24378ec951318482"
+      url "https://github.com/marcelocantos/jago/releases/download/v0.3.0/jago-0.3.0-linux-amd64.tar.gz"
+      sha256 "fcce1aa5546fab6eb1ba798f5fa01c0e4e0073dc808df635e40f5b3bac8ef58f"
     end
 
     on_arm do
-      url "https://github.com/marcelocantos/jago/releases/download/v0.2.0/jago-0.2.0-linux-arm64.tar.gz"
-      sha256 "5e57b9cae32253831661c611c5483afb74dba8c8ff23bf4c73de6f6a139dff80"
+      url "https://github.com/marcelocantos/jago/releases/download/v0.3.0/jago-0.3.0-linux-arm64.tar.gz"
+      sha256 "3170fbb271fada18725673fb391857cd456e9e32e44e357fad4bb2f37c7d5f0f"
     end
   end
 
