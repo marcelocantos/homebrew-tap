@@ -20,6 +20,7 @@ brew install marcelocantos/tap/<formula>
 | [cv](https://github.com/marcelocantos/cv)                   | Build tool with make's dependency-graph model, minus 48 years of accumulated pai | `brew install cv`          |
 | [doit](https://github.com/marcelocantos/doit)               | Agentic gatekeeper for claude code  three-level policy engine, starlark rules,   | `brew install doit`        |
 | [ged](https://github.com/marcelocantos/ge)                  | ge development daemon — dashboard and bridge for game servers and players        | `brew install ged`         |
+| [jago](https://github.com/marcelocantos/jago)               | Command-line transpiler from spring boot applications to go                      | `brew install jago`        |
 | [jevons](https://github.com/marcelocantos/jevons)           | Personal ai assistant  grok acp overseer, fleet of coding agents, voice-first w  | `brew install jevons`      |
 | [loadmon](https://github.com/marcelocantos/loadmon)         | Menu-bar cpu, gpu, network, and disk monitor                                     | `brew install loadmon`     |
 | [mcpbridge](https://github.com/marcelocantos/mcpbridge)     | Transparent wrapper for mcp servers  keeps agent sessions alive across server r  | `brew install mcpbridge`   |
