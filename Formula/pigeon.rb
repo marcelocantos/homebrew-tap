@@ -5,27 +5,27 @@
 class Pigeon < Formula
   desc "Encrypted webtransport relay library for go, swift, kotlin, c and typescript"
   homepage "https://github.com/marcelocantos/pigeon"
-  url "https://github.com/marcelocantos/pigeon/archive/refs/tags/v0.36.0.tar.gz"
-  version "0.36.0"
-  sha256 "f82bd1b2388291075f4590b433c3d1e44a125975126d01e917fe5712c61f9bd7"
+  url "https://github.com/marcelocantos/pigeon/archive/refs/tags/v0.37.0.tar.gz"
+  version "0.37.0"
+  sha256 "c165a4f3e7b5242b6d0569218990a027e6a81bb765de4f06ccf4c2a2efd7ebdc"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcelocantos/pigeon/releases/download/v0.36.0/pigeon-0.36.0-darwin-arm64.tar.gz"
-      sha256 "bc0b86ba064105d4b48ddcf1ba6bb11484c65208bbac7742513061a4d82dc387"
+      url "https://github.com/marcelocantos/pigeon/releases/download/v0.37.0/pigeon-0.37.0-darwin-arm64.tar.gz"
+      sha256 "1e112edd4cdd34409737dd2dcabc266136d158073476f900f243130717bfdb2b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcelocantos/pigeon/releases/download/v0.36.0/pigeon-0.36.0-linux-amd64.tar.gz"
-      sha256 "09a2ec244b6821ea4d9c05479d10178897b83dd64bac562c1767874bc3b85753"
+      url "https://github.com/marcelocantos/pigeon/releases/download/v0.37.0/pigeon-0.37.0-linux-amd64.tar.gz"
+      sha256 "b674c02f34bfa55d54be2ff1bc3a06b4553f56fb72e223e2a75f15c27f045c59"
     end
 
     on_arm do
-      url "https://github.com/marcelocantos/pigeon/releases/download/v0.36.0/pigeon-0.36.0-linux-arm64.tar.gz"
-      sha256 "300efe714f3296e67d1e21ab6e1a03d08518b2265096de487b76d4884a8f2f1c"
+      url "https://github.com/marcelocantos/pigeon/releases/download/v0.37.0/pigeon-0.37.0-linux-arm64.tar.gz"
+      sha256 "3106372057d4cd77da6df226dd037ca31da4719699728829bbaa9e18059fa561"
     end
   end
 
