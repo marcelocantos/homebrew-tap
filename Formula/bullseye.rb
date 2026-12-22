@@ -5,27 +5,27 @@
 class Bullseye < Formula
   desc "Mcp server for managing targets  desired states with dependency tracking and fr"
   homepage "https://github.com/marcelocantos/bullseye"
-  url "https://github.com/marcelocantos/bullseye/archive/refs/tags/v0.68.0.tar.gz"
-  version "0.68.0"
-  sha256 "b3a7b487be7a74efb9eb157c543ad5bcc546cccb4f040bcb4208a3713552611f"
+  url "https://github.com/marcelocantos/bullseye/archive/refs/tags/v0.69.0.tar.gz"
+  version "0.69.0"
+  sha256 "88eacffe27b5d2586ab7f9621426a8467ab7251fa80ff63d51a4013d52515a47"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcelocantos/bullseye/releases/download/v0.68.0/bullseye-0.68.0-darwin-arm64.tar.gz"
-      sha256 "9626e6170b91acd8bd8304a172851c9d2063622ddd57f2c826d881750b552262"
+      url "https://github.com/marcelocantos/bullseye/releases/download/v0.69.0/bullseye-0.69.0-darwin-arm64.tar.gz"
+      sha256 "c61bb1ee4d4ec6905ffc04c8b780f222927de93e4dec79da3bec785e521300bf"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcelocantos/bullseye/releases/download/v0.68.0/bullseye-0.68.0-linux-amd64.tar.gz"
-      sha256 "a8041aacdd7628989f41d75c7bd6cc24380ef65f2d216fffce88b553a5867cc4"
+      url "https://github.com/marcelocantos/bullseye/releases/download/v0.69.0/bullseye-0.69.0-linux-amd64.tar.gz"
+      sha256 "3e0e5a2c7f8e53125214097b6a4c8a803b6f3126ea55a4ae3f7af172e3035f4e"
     end
 
     on_arm do
-      url "https://github.com/marcelocantos/bullseye/releases/download/v0.68.0/bullseye-0.68.0-linux-arm64.tar.gz"
-      sha256 "fcae7106e83f877700a6133c5f360e5765997e8ce3b37d84ab8fbfb2fd667de2"
+      url "https://github.com/marcelocantos/bullseye/releases/download/v0.69.0/bullseye-0.69.0-linux-arm64.tar.gz"
+      sha256 "97bd74a3c7f60a780c7d7ee36075c3d4705f16d0b5cb9e32f2d4aa2d6bb514c0"
     end
   end
 
