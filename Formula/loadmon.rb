@@ -16,15 +16,15 @@ class Loadmon < Formula
 
   desc "Menu-bar cpu, gpu, network, and disk monitor"
   homepage "https://github.com/marcelocantos/loadmon"
-  url "https://github.com/marcelocantos/loadmon/archive/refs/tags/v0.18.0.tar.gz"
-  version "0.18.0"
-  sha256 "9084c21f739191657c3bf8b713d270272135c5dd15639101a74574e6780b0ef0"
+  url "https://github.com/marcelocantos/loadmon/archive/refs/tags/v0.19.0.tar.gz"
+  version "0.19.0"
+  sha256 "aba4472622925c2df86af68a69dc595e5f3b617c7af43d0ab7f41d3333729e65"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcelocantos/loadmon/releases/download/v0.18.0/loadmon-0.18.0-darwin-arm64.tar.gz"
-      sha256 "2f8a6d0082502951573de67cd237ea59c87abb9e38bb59fc57b6986c8b841342"
+      url "https://github.com/marcelocantos/loadmon/releases/download/v0.19.0/loadmon-0.19.0-darwin-arm64.tar.gz"
+      sha256 "df14718e007abbb1e12fb46190a590d4485c1252638a01b3ea6e2d593cc093f9"
     end
   end
 
