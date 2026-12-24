@@ -12,27 +12,27 @@ class Mcpbridge < Formula
 
   desc "Transparent wrapper for mcp servers  keeps agent sessions alive across server r"
   homepage "https://github.com/marcelocantos/mcpbridge"
-  url "https://github.com/marcelocantos/mcpbridge/archive/refs/tags/v0.10.0.tar.gz"
-  version "0.10.0"
-  sha256 "6e825e34a4db155631bf2efd41010610953ca2c65ae816814407c32eee1738af"
+  url "https://github.com/marcelocantos/mcpbridge/archive/refs/tags/v0.13.0.tar.gz"
+  version "0.13.0"
+  sha256 "7c1fb173e2b3c427a9d936140b9e0ba7f72b20cebddb99716bdd7131a857836b"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcelocantos/mcpbridge/releases/download/v0.10.0/mcpbridge-0.10.0-darwin-arm64.tar.gz"
-      sha256 "81803f30f451c4985e0c89c5cc0838cb6b5034ffe0bf30423aa7d2df9ca45c75"
+      url "https://github.com/marcelocantos/mcpbridge/releases/download/v0.13.0/mcpbridge-0.13.0-darwin-arm64.tar.gz"
+      sha256 "fa68c6113ebe5077c07522d79fda377c6e8f80b6dee11198ba3346a533f3d429"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcelocantos/mcpbridge/releases/download/v0.10.0/mcpbridge-0.10.0-linux-amd64.tar.gz"
-      sha256 "06a279c6ca0c0a157716d04fedb192fb52782bc2b6add7b04909d269333b3c96"
+      url "https://github.com/marcelocantos/mcpbridge/releases/download/v0.13.0/mcpbridge-0.13.0-linux-amd64.tar.gz"
+      sha256 "1273b52bc2acc49ef884d37f265f0befda0d4bd2fbe77df4a7d4d2aea9ca9b30"
     end
 
     on_arm do
-      url "https://github.com/marcelocantos/mcpbridge/releases/download/v0.10.0/mcpbridge-0.10.0-linux-arm64.tar.gz"
-      sha256 "4986e6339d2336c180d570d70000a897ab1cc685f5662989057e161477068f18"
+      url "https://github.com/marcelocantos/mcpbridge/releases/download/v0.13.0/mcpbridge-0.13.0-linux-arm64.tar.gz"
+      sha256 "7b0aba4c70dc65c0416f66c5a690eb09c5b263d91a5bc87c01c3c065c01c79a9"
     end
   end
 
