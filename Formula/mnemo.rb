@@ -35,15 +35,15 @@ class Mnemo < Formula
 
   desc "Searchable memory for coding-agent session transcripts"
   homepage "https://github.com/marcelocantos/mnemo"
-  url "https://github.com/marcelocantos/mnemo/archive/refs/tags/v0.125.0.tar.gz"
-  version "0.125.0"
-  sha256 "6e5215c8a091a97fb0b276d9c627a6ce7db449d28545f0b0b3093caa13865c63"
+  url "https://github.com/marcelocantos/mnemo/archive/refs/tags/v0.126.0.tar.gz"
+  version "0.126.0"
+  sha256 "d2692861534f88d112126952f809d243c676b1968509405d79cb408fb5cc5e41"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcelocantos/mnemo/releases/download/v0.125.0/mnemo-0.125.0-darwin-arm64.tar.gz"
-      sha256 "57f81754e0bc25ae9c71c19697ea78d14e9d03e4593b35731531d2033f834c6c"
+      url "https://github.com/marcelocantos/mnemo/releases/download/v0.126.0/mnemo-0.126.0-darwin-arm64.tar.gz"
+      sha256 "6401a37a97cddfd14d1ba65dd2bcd08413f30a8fc0f6635cb763b3ae446e45dc"
     end
   end
 
