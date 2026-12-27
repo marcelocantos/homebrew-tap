@@ -26,27 +26,27 @@ class Claudia < Formula
 
   desc "Go library for embedding coding agents behind one seat api"
   homepage "https://github.com/marcelocantos/claudia"
-  url "https://github.com/marcelocantos/claudia/archive/refs/tags/v0.89.0.tar.gz"
-  version "0.89.0"
-  sha256 "e1f4bc70181a4db77c734a4d96ce27e481ba267fb80333266a1a29c2d12138f9"
+  url "https://github.com/marcelocantos/claudia/archive/refs/tags/v0.90.0.tar.gz"
+  version "0.90.0"
+  sha256 "73b0c02092185b481ce105f07f1709087016211951e961a7df22f9ab95ef4344"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcelocantos/claudia/releases/download/v0.89.0/claudia-0.89.0-darwin-arm64.tar.gz"
-      sha256 "3a30547572b93cc61d1b9059583474ca40d5e469eed6c9cbc2e14f603777fba5"
+      url "https://github.com/marcelocantos/claudia/releases/download/v0.90.0/claudia-0.90.0-darwin-arm64.tar.gz"
+      sha256 "fd100e7cec3408a5444830e3f9cdbf220362ffed9b115e3059ccfe9dded718a9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcelocantos/claudia/releases/download/v0.89.0/claudia-0.89.0-linux-amd64.tar.gz"
-      sha256 "ae8c3e8b00fa46c708c64aec1121d1af2a433f689a31a27ceb6723c8a6d1721d"
+      url "https://github.com/marcelocantos/claudia/releases/download/v0.90.0/claudia-0.90.0-linux-amd64.tar.gz"
+      sha256 "3af98c5fc6b45ede1fa790651bba85cb0a7858d96494a91c73117e57a5179dc0"
     end
 
     on_arm do
-      url "https://github.com/marcelocantos/claudia/releases/download/v0.89.0/claudia-0.89.0-linux-arm64.tar.gz"
-      sha256 "99d824e7704915483d6d475764846a47b3110e14b6423b619ef5d4bec3483e75"
+      url "https://github.com/marcelocantos/claudia/releases/download/v0.90.0/claudia-0.90.0-linux-arm64.tar.gz"
+      sha256 "909911fc313fd730dca9ec0ff1bffe643fbe25277426cf96760e275f1f676dda"
     end
   end
 
