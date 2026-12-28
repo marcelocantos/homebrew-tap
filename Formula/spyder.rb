@@ -66,15 +66,15 @@ class Spyder < Formula
 
   desc "Http mcp server for cross-platform mobile device orchestration and agent-friendl"
   homepage "https://github.com/marcelocantos/spyder"
-  url "https://github.com/marcelocantos/spyder/archive/refs/tags/v0.149.0.tar.gz"
-  version "0.149.0"
-  sha256 "f7107a4302e121321a5e540439655bf5bc2ec8d8ecea43364d8465e48821fe20"
+  url "https://github.com/marcelocantos/spyder/archive/refs/tags/v0.150.0.tar.gz"
+  version "0.150.0"
+  sha256 "67090013ece55f207538eaf15879e1383d0176fe7eed6f9c948195828eb00218"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcelocantos/spyder/releases/download/v0.149.0/spyder-0.149.0-darwin-arm64.tar.gz"
-      sha256 "a034e0ac8326558bfe518c6ff2a97866ee373224d35f73e741682f49bc4d358f"
+      url "https://github.com/marcelocantos/spyder/releases/download/v0.150.0/spyder-0.150.0-darwin-arm64.tar.gz"
+      sha256 "b2fa408b95cb8ff308f76ce0faf64610bb3c8d0337eb7edc300c9697391e41c0"
     end
   end
 
