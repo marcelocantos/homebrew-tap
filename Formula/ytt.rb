@@ -11,27 +11,27 @@ class Ytt < Formula
 
   desc "Fetch youtube video transcripts from the command line"
   homepage "https://github.com/marcelocantos/ytt"
-  url "https://github.com/marcelocantos/ytt/archive/refs/tags/v0.18.0.tar.gz"
-  version "0.18.0"
-  sha256 "65a7a8157d6a95e847200847a3cdcc76cd45a80e5a8274b62b94ce10fa0467ac"
+  url "https://github.com/marcelocantos/ytt/archive/refs/tags/v0.19.0.tar.gz"
+  version "0.19.0"
+  sha256 "14da877f933ac05c4f591360e96e335ae434e7565176977b7b42a488fccf6cf6"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/marcelocantos/ytt/releases/download/v0.18.0/ytt-0.18.0-darwin-arm64.tar.gz"
-      sha256 "6a618bdd4b1f86030671e62615b4029996ecc84feb13de2feb7afa82de933a02"
+      url "https://github.com/marcelocantos/ytt/releases/download/v0.19.0/ytt-0.19.0-darwin-arm64.tar.gz"
+      sha256 "4ce2a818393a8275c7ff0daac2c54dc569b1a0472099284f3c93b1da84de619b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/marcelocantos/ytt/releases/download/v0.18.0/ytt-0.18.0-linux-amd64.tar.gz"
-      sha256 "264d4a8192c01e013fe1c0dcb8c98b22f0b1729028983985e150a786c7ad036b"
+      url "https://github.com/marcelocantos/ytt/releases/download/v0.19.0/ytt-0.19.0-linux-amd64.tar.gz"
+      sha256 "f6b2529a119527b70078160d53b732247ffa8b1f2cac6c7552ae8e0e7f373a92"
     end
 
     on_arm do
-      url "https://github.com/marcelocantos/ytt/releases/download/v0.18.0/ytt-0.18.0-linux-arm64.tar.gz"
-      sha256 "7202c40e3d44dc25d7198f16e65fcd42577d347600cbc066fbb593774045c11d"
+      url "https://github.com/marcelocantos/ytt/releases/download/v0.19.0/ytt-0.19.0-linux-arm64.tar.gz"
+      sha256 "40ee26c335761b208073fb5dcb7ad72c0c892647754f2f18cdafad6b8a688035"
     end
   end
 
